@@ -3,7 +3,7 @@
 
 ### Links
 
-- Solution URL: [Github](https://github.com/akash-agasur/social-proof-section)
+- Solution URL: [Github]()
 - Live Site URL: [vercel Link](https://social-proof-section-delta-nine.vercel.app/)
 
 ### ScreenShot
@@ -13,7 +13,7 @@
 
 ### Author
 
-[Akash-Agasur](https://www.linkedin.com/in/akash--agasur/)
+[Vinay-Parit](https://www.linkedin.com/in/vinay-parit/)
 
 
 ### Built with
