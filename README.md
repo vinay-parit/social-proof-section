@@ -3,8 +3,8 @@
 
 ### Links
 
-- Solution URL: [Github]()
-- Live Site URL: [vercel Link](https://social-proof-section-delta-nine.vercel.app/)
+- Solution URL: [Github](https://github.com/vinay-parit/social-proof-section)
+- Live Site URL: [vercel Link](https://social-proof-section-two-wine.vercel.app/)
 
 ### ScreenShot
 
